@@ -214,6 +214,9 @@ Your browser does not support the video tag.
 <p>YouTube video (iframe):</p>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/l4f9QF0SGuQ" frameborder="0" allowfullscreen></iframe>
 
+<p>Website iframe:</p>
+<iframe src="http://www.example.com/" frameborder="0"></iframe>
+
 <hr />
 
 <h1 id="form-elements">Form Elements</h1>
