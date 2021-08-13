@@ -1,6 +1,6 @@
 # HTML Embed Test
 
-The content below is copied from [Poor Man's Styleguide](https://www.poormansstyleguide.com/) and embedded in the wiki as HTML. It covers most visual HTML tags. Any HTML tags that don't display properly are probably not supported by in Github Wikis.
+The content below is copied from [Poor Man's Styleguide](https://bryanbraun.com/poor-mans-styleguide) and embedded in the wiki as HTML. It covers most visual HTML tags. Any HTML tags that don't display properly are probably not supported by in Github Wikis.
 
 ***
 
